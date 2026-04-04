@@ -9,7 +9,7 @@ struct Person {
 
 void clear_input_buffer() {
     int c;
-    while ((c = fgetc(stdin)) != '\n' && c != EOF);  // Читаем до конца строки
+    while ((c = fgetc(stdin)) != '\n' && c != EOF);
 }
 
 void input_person(struct Person *p) {
